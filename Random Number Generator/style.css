@@ -1,0 +1,73 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+}
+.container
+{
+    background-color: white;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+}
+h1{
+    font-size: 40px;
+    font-weight: bold;
+    padding: 20px;
+    text-align: center;
+}
+.input-generator {
+    margin-bottom: 20px;
+}
+input[type="number"]
+{
+    border:1px solid lab(100% 0.01 -0.01)
+    border-radius:8px;
+    padding: 4px;
+    width:80px;
+    margin:10px 5px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+button:hover{
+    background-color: #45a049;
+}
+button:active{
+    background-color: #3e8e41;
+}
+#randomnumber
+{
+    font-size: 20px;
+    font-weight: bolder;
+    margin:;
+    color:grey;
+    padding: 10px;
+}
+#reset {
+    background-color: #f44336;
+    margin-top: 10px;
+}
+
+#reset:hover {
+    background-color: #e53935;
+}
